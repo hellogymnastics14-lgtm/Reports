@@ -1,0 +1,14 @@
+{
+  "source": "superbia_superbia command=skills (observed live MCP tool output)",
+  "result": {
+    "count": 1,
+    "skills": [
+      {
+        "description": "orchestrated super-engineer to handle complex requests.",
+        "name": "Crescendo"
+      }
+    ]
+  },
+  "source_list": "superbia_superbia command=list -> skills.rule",
+  "skills_rule": "Do not load skills by default. Load only on an explicit user request such as 'load skill <name> for ...'."
+}

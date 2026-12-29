@@ -1,0 +1,9 @@
+b entries: 4448
+perm triplets: [[1, 4448], [1, 3703], [3704, 4448]]
+perm keys: 1 2 1 2 1 2 2 1 1 -1
+after perm, sample: [b'(.@(s7', b'(`IJ%(Po', b'(i=0:D2kX$3nR']
+Z size 85 g size 64
+decoded: 4448 printable utf8: 878
+Z alphabet: 42BP1T]N9c!R3rZ8J#se?-G._`=,%5q*)i7UE&gF'"(OX>;LtDYQ/bap[<jS^:Kf6@hunWVIoH$kld+\C0MAm
+g alphabet: 1vHNhmd7bwCpyUVlZ3JrL8TaK5eAsjF2o0YSG49gc6uDIEqXfQPRnxB+kizOtM/W
+32-bit key stream: count=7889 min=22405 max=4294958514
